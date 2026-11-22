@@ -8,7 +8,9 @@ const LANA: PackedScene = preload("res://scenes/lana.tscn")
 @onready var players: Node3D = $Players
 @onready var checkpoints: Node3D = $Checkpoints
 @onready var meta: FinishLine = $Meta
+@onready var timer: Timer = $Timer
 
+@export var countdown: float = 5.0
 @export var laps: int = 1
 ## Cada cuántos segundos el servidor recalcula las posiciones de la carrera
 @export var intervalo_posiciones: float = 0.5
@@ -32,16 +34,31 @@ func _ready() -> void:
 		meta.area.body_entered.connect(on_game_over)
 	for i: int in Game.players.size():
 		var player_data: Statics.PlayerData = Game.players[i]
-		var player_inst = player_scene.instantiate()
+		var player_inst: Auto = player_scene.instantiate()
 		player_inst.name = str(player_data.id)
 		players.add_child(player_inst)
 		player_inst.setup(player_data)
 		player_inst.global_transform = spawn_points.get_child(i).global_transform
 		player_data.player = player_inst
+		player_inst.toggleInputSync(false)
+		player_inst.hud.label_countdown.hide()
 
 		player_inst.last_checkpoint = checkpoints.get_child(
 			checkpoints.get_child_count() - 1
 		)
+	# aqui va el timer
+	timer.wait_time = countdown
+	if multiplayer.is_server():
+		Game.vote_updated.connect(_update_vote)
+		timer.timeout.connect(func() -> void: toggleInputBroadcast.rpc(true))
+	Game.set_current_player_vote(true)
+	
+func _process(_delta: float) -> void:
+	if timer.is_stopped():
+		return
+	for player: Auto in players.get_children():
+		var tiempo_formateado: String = "%.2f s" % timer.time_left
+		player.hud.label_countdown.text = str(tiempo_formateado)
 
 func _physics_process(delta: float) -> void:
 	if not multiplayer.is_server():
@@ -142,3 +159,25 @@ func request_mancha() -> void:
 		var target_id: int = player.get_multiplayer_authority()
 		if target_id != lanzador_id:
 			player.recibir_debuff_mancha.rpc_id(target_id, 5.0)
+
+@rpc("any_peer", "call_local", "reliable")
+func toggleInputBroadcast(value: bool) -> void:
+	for player: Auto in players.get_children():
+		player.toggleInputSync(value)
+		player.hud.label_countdown.hide()
+		
+func _update_vote(_id: int) -> void:
+	var consenso: bool = true
+	for player: Statics.PlayerData in Game.players:
+		if player.vote == false:
+			consenso = false
+			break
+	if consenso:
+		start_timer_rpc.rpc()
+		Game.reset_votes()
+
+@rpc("call_local", "reliable")
+func start_timer_rpc() -> void:
+	timer.start()
+	for player: Auto in players.get_children():
+		player.hud.label_countdown.show()
