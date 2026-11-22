@@ -24,6 +24,7 @@ config/icon="res://icon.svg"
 Debug="*res://autoloads/debug.gd"
 Game="*res://autoloads/game.tscn"
 Lobby="*res://autoloads/lobby.tscn"
+Musica="*res://autoloads/musica.gd"
 
 [debug]
 
