@@ -85,7 +85,7 @@ func _ready() -> void:
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("test") and is_multiplayer_authority():
 		test.rpc()
-		rpc_rayito_effect.rpc()
+		solicitar_lana()
 
 func setup(player_data: Statics.PlayerData) -> void:
 	label_3d.text = player_data.name
@@ -242,10 +242,11 @@ func usar_item() -> void:
 ## El servidor le da un ítem a este jugador al tocar una caja
 @rpc("any_peer", "call_local", "reliable")
 func recibir_item(tipo: Items.Tipo) -> void:
-	if multiplayer.get_remote_sender_id() != 1 or not is_multiplayer_authority():
-		return
-	if item != Items.Tipo.NINGUNO:
-		return
+	Debug.log(tipo)
+	#if multiplayer.get_remote_sender_id() != 1 or not is_multiplayer_authority():
+	#	return
+	#if item != Items.Tipo.NINGUNO:
+	#	return
 	item = tipo
 	usos_item = Items.USOS.get(tipo, 1)
 	item_cambiado.emit(item, usos_item)
@@ -360,3 +361,23 @@ func rpc_rayito_effect() -> void:
 	for player_data: Statics.PlayerData in Game.players:
 		if not player_data.player == self:
 			player_data.player.rayito_effect()
+			
+func solicitar_mancha() -> void:
+	var carrera = get_tree().get_first_node_in_group("carrera")
+
+	if carrera:
+		carrera.request_mancha.rpc_id(1)
+
+func solicitar_lana() -> void:
+	var carrera = get_tree().get_first_node_in_group("carrera")
+	if carrera:
+		var posicion: Vector3 = global_position
+		var direccion: Vector3 = -global_transform.basis.z
+
+		carrera.request_lana.rpc_id(1, posicion, direccion)
+
+func toggleInputSync(value: bool) -> void:
+	input_synchronizer.set_physics_process(value)
+
+func init_countdown(count: float) -> void:
+	hud.init_countdown(count)
