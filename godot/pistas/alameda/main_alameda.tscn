@@ -40,7 +40,7 @@ directional_shadow_max_distance = 200.0
 [node name="PistaAlameda" parent="." unique_id=1429530371 instance=ExtResource("4_pista")]
 
 [node name="Meta" parent="." unique_id=1729383643 instance=ExtResource("5_meta")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -30, 0, 0)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 24.097847, 0, 0)
 
 [node name="SpawnPoints" type="Node3D" parent="." unique_id=1352715448]
 
@@ -72,29 +72,128 @@ transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 11, 0.5, 3)
 script = ExtResource("6_checkpoints")
 checkpoint_scene = ExtResource("7_checkpoint")
 
-[node name="Marker3D1" type="Marker3D" parent="Checkpoint Markers" unique_id=936779587]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -195.5, 0, 3.17)
+[node name="Marker3D" type="Marker3D" parent="Checkpoint Markers" unique_id=1955867556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.01901, 0, 0)
 
-[node name="Marker3D2" type="Marker3D" parent="Checkpoint Markers" unique_id=833418187]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -200.04, 0, 130.13)
+[node name="Marker3D2" type="Marker3D" parent="Checkpoint Markers" unique_id=1140224252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -72.144966, 0, 0)
 
-[node name="Marker3D3" type="Marker3D" parent="Checkpoint Markers" unique_id=279992092]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.95, 0, 129.32)
+[node name="Marker3D3" type="Marker3D" parent="Checkpoint Markers" unique_id=1153811296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -124.99901, 0, -2.4946098)
 
-[node name="Marker3D4" type="Marker3D" parent="Checkpoint Markers" unique_id=192240076]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 95.64, 0, 120.87)
+[node name="Marker3D4" type="Marker3D" parent="Checkpoint Markers" unique_id=1101543878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.00198, 0, 1.3199234)
 
-[node name="Marker3D5" type="Marker3D" parent="Checkpoint Markers" unique_id=2052668876]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 251.77, 0, 88.31)
+[node name="Marker3D5" type="Marker3D" parent="Checkpoint Markers" unique_id=1382169562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.40488, 0, 2.116363)
 
-[node name="Marker3D6" type="Marker3D" parent="Checkpoint Markers" unique_id=2104865188]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 283.47, 0, -67.47)
+[node name="Marker3D6" type="Marker3D" parent="Checkpoint Markers" unique_id=685498422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -215.66994, 0, 18.839798)
 
-[node name="Marker3D7" type="Marker3D" parent="Checkpoint Markers" unique_id=1431797957]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170.68, 0, -141.17)
+[node name="Marker3D7" type="Marker3D" parent="Checkpoint Markers" unique_id=1353819120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -239.30229, 0, 41.21958)
 
-[node name="Marker3D8" type="Marker3D" parent="Checkpoint Markers" unique_id=212519476]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138, 0, 0)
+[node name="Marker3D8" type="Marker3D" parent="Checkpoint Markers" unique_id=971467651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240.86038, 0, 66.851166)
+
+[node name="Marker3D9" type="Marker3D" parent="Checkpoint Markers" unique_id=1914172539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -238.34615, 0, 93.28938)
+
+[node name="Marker3D10" type="Marker3D" parent="Checkpoint Markers" unique_id=849549903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225.65791, 0, 117.32795)
+
+[node name="Marker3D11" type="Marker3D" parent="Checkpoint Markers" unique_id=1373378073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -204.24722, 0, 128.44095)
+
+[node name="Marker3D12" type="Marker3D" parent="Checkpoint Markers" unique_id=200982040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170.5965, 0, 125.68787)
+
+[node name="Marker3D13" type="Marker3D" parent="Checkpoint Markers" unique_id=1661823461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -129.827, 0, 124.457214)
+
+[node name="Marker3D14" type="Marker3D" parent="Checkpoint Markers" unique_id=471039580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -84.60867, 0, 148.0193)
+
+[node name="Marker3D15" type="Marker3D" parent="Checkpoint Markers" unique_id=822361866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.628433, 0, 126.70836)
+
+[node name="Marker3D16" type="Marker3D" parent="Checkpoint Markers" unique_id=1109052178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.497387, 0, 118.044205)
+
+[node name="Marker3D17" type="Marker3D" parent="Checkpoint Markers" unique_id=743081764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.59045, 0, 144.61465)
+
+[node name="Marker3D18" type="Marker3D" parent="Checkpoint Markers" unique_id=1738595468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.492676, 0, 134.59334)
+
+[node name="Marker3D19" type="Marker3D" parent="Checkpoint Markers" unique_id=1742722078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.205185, 0, 120.31508)
+
+[node name="Marker3D20" type="Marker3D" parent="Checkpoint Markers" unique_id=799978584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170.20609, 0, 120.13207)
+
+[node name="Marker3D21" type="Marker3D" parent="Checkpoint Markers" unique_id=1471376838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198.65012, 0, 114.37354)
+
+[node name="Marker3D22" type="Marker3D" parent="Checkpoint Markers" unique_id=1836351476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 233.73643, 0, 105.41267)
+
+[node name="Marker3D23" type="Marker3D" parent="Checkpoint Markers" unique_id=1789121335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 264.1909, 0, 75.63523)
+
+[node name="Marker3D24" type="Marker3D" parent="Checkpoint Markers" unique_id=1904185392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 280.61725, 0, 51.762096)
+
+[node name="Marker3D25" type="Marker3D" parent="Checkpoint Markers" unique_id=1248359887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 283.3158, 0, 21.946436)
+
+[node name="Marker3D26" type="Marker3D" parent="Checkpoint Markers" unique_id=1266621305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 285.96445, 0, 3.5644054)
+
+[node name="Marker3D27" type="Marker3D" parent="Checkpoint Markers" unique_id=1278967225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 289.28824, 0, -17.631714)
+
+[node name="Marker3D28" type="Marker3D" parent="Checkpoint Markers" unique_id=1537718943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 285.25327, 0, -61.313374)
+
+[node name="Marker3D29" type="Marker3D" parent="Checkpoint Markers" unique_id=85389429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 276.69217, 0, -93.08379)
+
+[node name="Marker3D30" type="Marker3D" parent="Checkpoint Markers" unique_id=242047231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 270.17712, 0, -119.04552)
+
+[node name="Marker3D31" type="Marker3D" parent="Checkpoint Markers" unique_id=728762778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225.73555, 0, -149.72966)
+
+[node name="Marker3D32" type="Marker3D" parent="Checkpoint Markers" unique_id=1666734681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 202.88348, 0, -153.30922)
+
+[node name="Marker3D33" type="Marker3D" parent="Checkpoint Markers" unique_id=154771344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 169.35509, 0, -140.61313)
+
+[node name="Marker3D34" type="Marker3D" parent="Checkpoint Markers" unique_id=773430981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.10092, 0, -118.23061)
+
+[node name="Marker3D35" type="Marker3D" parent="Checkpoint Markers" unique_id=2063484989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.68271, 0, -93.06228)
+
+[node name="Marker3D36" type="Marker3D" parent="Checkpoint Markers" unique_id=1800060102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.07373, 0, -60.298344)
+
+[node name="Marker3D37" type="Marker3D" parent="Checkpoint Markers" unique_id=1201212123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.41362, 0, -24.255375)
+
+[node name="Marker3D38" type="Marker3D" parent="Checkpoint Markers" unique_id=410391780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.36302, 0, -0.0012283325)
+
+[node name="Marker3D39" type="Marker3D" parent="Checkpoint Markers" unique_id=382498685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 83.78635, 0, -0.02423048)
+
+[node name="Marker3D40" type="Marker3D" parent="Checkpoint Markers" unique_id=1200619286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.180775, 0, -0.052383423)
+
+[node name="Marker3D41" type="Marker3D" parent="Checkpoint Markers" unique_id=816255579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.051624, 0, -0.052383423)
 
 [node name="Players" type="Node3D" parent="." unique_id=1301258243]
 
