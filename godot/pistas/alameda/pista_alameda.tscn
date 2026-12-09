@@ -1,9 +1,10 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://d3a28cs3g2u0x"]
 
-[ext_resource type="Script" path="res://scripts/pista_generador.gd" id="1_gen"]
-[ext_resource type="Script" path="res://scripts/ciudad_relleno.gd" id="2_ciudad"]
-[ext_resource type="Shader" path="res://shaders/asfalto.gdshader" id="3_asfalto"]
-[ext_resource type="Shader" path="res://shaders/barrera.gdshader" id="4_barrera"]
+[ext_resource type="Script" uid="uid://ccpbwxi2lgm84" path="res://scripts/hdri.gd" id="1_3g74d"]
+[ext_resource type="Script" uid="uid://x5c16wypojr" path="res://scripts/pista_generador.gd" id="1_gen"]
+[ext_resource type="Script" uid="uid://cjebcot3lpmqk" path="res://scripts/ciudad_relleno.gd" id="2_ciudad"]
+[ext_resource type="Shader" uid="uid://dejf77nk0j2mf" path="res://shaders/asfalto.gdshader" id="3_asfalto"]
+[ext_resource type="Shader" uid="uid://djjf0rgnis6nx" path="res://shaders/barrera.gdshader" id="4_barrera"]
 [ext_resource type="PackedScene" path="res://pistas/alameda/hitos/la_moneda.tscn" id="5_moneda"]
 [ext_resource type="PackedScene" path="res://pistas/alameda/hitos/torre_entel.tscn" id="6_entel"]
 [ext_resource type="PackedScene" path="res://pistas/alameda/hitos/cerro_santa_lucia.tscn" id="7_cerro"]
@@ -12,21 +13,23 @@
 [ext_resource type="PackedScene" path="res://pistas/alameda/hitos/casa_central_uchile.tscn" id="10_uchile"]
 [ext_resource type="PackedScene" path="res://pistas/alameda/hitos/barrio_republica.tscn" id="11_republica"]
 [ext_resource type="PackedScene" path="res://pistas/alameda/hitos/cordillera.tscn" id="12_cordillera"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torre_santander.glb" id="20_torre_santander"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/edificio_residencial.glb" id="21_edificio_residencial"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torre_s14_a.glb" id="22_torre_s14_a"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torre_s14_d.glb" id="23_torre_s14_d"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/hotel_marriott.glb" id="24_hotel_marriott"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torre_s14_b.glb" id="25_torre_s14_b"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torre_s14_c.glb" id="26_torre_s14_c"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torre_s14_e.glb" id="27_torre_s14_e"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/torres_alameda.glb" id="28_torres_alameda"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/edificio_aguas.glb" id="29_edificio_aguas"]
-[ext_resource type="PackedScene" path="res://pistas/alameda/modelos/edificio_diego_portales.glb" id="30_edificio_diego_portales"]
-[ext_resource type="Texture2D" path="res://pistas/alameda/texturas/fachada_rosada.png" id="40_fachada_rosada"]
-[ext_resource type="Texture2D" path="res://pistas/alameda/texturas/fachada_ministerio.png" id="41_fachada_ministerio"]
-[ext_resource type="Texture2D" path="res://pistas/alameda/texturas/fachada_torre_blanca.png" id="42_fachada_torre_blanca"]
-[ext_resource type="Texture2D" path="res://pistas/alameda/texturas/fachada_balcones.png" id="43_fachada_balcones"]
+[ext_resource type="PackedScene" uid="uid://b6pkjf4c6t7y5" path="res://pistas/alameda/modelos/torre_santander.glb" id="20_torre_santander"]
+[ext_resource type="PackedScene" uid="uid://bc3xf3ma5u1c" path="res://pistas/alameda/modelos/edificio_residencial.glb" id="21_edificio_residencial"]
+[ext_resource type="PackedScene" uid="uid://d2aogrghvpqu8" path="res://pistas/alameda/modelos/torre_s14_a.glb" id="22_torre_s14_a"]
+[ext_resource type="PackedScene" uid="uid://ddg8fw2yosvxl" path="res://pistas/alameda/modelos/torre_s14_d.glb" id="23_torre_s14_d"]
+[ext_resource type="PackedScene" uid="uid://dq7rwhfbf3nhi" path="res://pistas/alameda/modelos/hotel_marriott.glb" id="24_hotel_marriott"]
+[ext_resource type="PackedScene" uid="uid://s26a5in5onrh" path="res://pistas/alameda/modelos/torre_s14_b.glb" id="25_torre_s14_b"]
+[ext_resource type="PackedScene" uid="uid://crfahcqibup4t" path="res://pistas/alameda/modelos/torre_s14_c.glb" id="26_torre_s14_c"]
+[ext_resource type="PackedScene" uid="uid://cmevug4bxtoud" path="res://pistas/alameda/modelos/torre_s14_e.glb" id="27_torre_s14_e"]
+[ext_resource type="PackedScene" uid="uid://d3r6ylv18ubfy" path="res://pistas/alameda/modelos/torres_alameda.glb" id="28_torres_alameda"]
+[ext_resource type="PackedScene" uid="uid://vc1yagdohnvi" path="res://pistas/alameda/modelos/edificio_aguas.glb" id="29_edificio_aguas"]
+[ext_resource type="Script" uid="uid://tdyo8ivxx4wy" path="res://pistas/alameda/rampas.gd" id="29_rmwse"]
+[ext_resource type="PackedScene" uid="uid://b1hd1s458ndv0" path="res://pistas/alameda/modelos/edificio_diego_portales.glb" id="30_edificio_diego_portales"]
+[ext_resource type="PackedScene" uid="uid://b8akcfmxijtlw" path="res://scenes/rampa.tscn" id="30_rmwse"]
+[ext_resource type="Texture2D" uid="uid://b23telcf623ul" path="res://pistas/alameda/texturas/fachada_rosada.png" id="40_fachada_rosada"]
+[ext_resource type="Texture2D" uid="uid://b3q4wgh17syj" path="res://pistas/alameda/texturas/fachada_ministerio.png" id="41_fachada_ministerio"]
+[ext_resource type="Texture2D" uid="uid://ci6etjgedu2o8" path="res://pistas/alameda/texturas/fachada_torre_blanca.png" id="42_fachada_torre_blanca"]
+[ext_resource type="Texture2D" uid="uid://ufbf7s85bo27" path="res://pistas/alameda/texturas/fachada_balcones.png" id="43_fachada_balcones"]
 
 [sub_resource type="WorldBoundaryShape3D" id="Suelo_shape"]
 
@@ -41,8 +44,7 @@ size = Vector2(1600, 1200)
 closed = true
 bake_interval = 0.5
 _data = {
-"points": PackedVector3Array(26.667, 0, -0, -26.667, 0, 0, 140, 0, 0, 66.667, 0, -0, -66.667, 0, 0, 60, 0, 0, 70, 0, -0, -70, 0, 0, -60, 0, 0, 51.667, 0, -6, -51.667, 0, 6, -150, 0, 0, 30, 0, -25, -30, 0, 25, -215, 0, 18, -3.333, 0, -36.667, 3.333, 0, 36.667, -240, 0, 75, -33.333, 0, -15.667, 33.333, 0, 15.667, -205, 0, 128, -40, 0, -6.667, 40, 0, 6.667, -140, 0, 122, -38.333, 0, 1.333, 38.333, 0, -1.333, -85, 0, 148, -40, 0, 1, 40, 0, -1, -25, 0, 118, -41.667, 0, -0.667, 41.667, 0, 0.667, 35, 0, 145, -48.333, 0, 9, 48.333, 0, -9, 100, 0, 120, -51.667, 0, 11.667, 51.667, 0, -11.667, 180, 0, 118, -35, 0, 36, 35, 0, -36, 255, 0, 85, -8.333, 0, 55, 8.333, 0, -55, 285, 0, 10, 13.333, 0, 49.333, -13.333, 0, -49.333, 280, 0, -80, 33.333, 0, 21.667, -33.333, 0, -21.667, 245, 0, -138, 31.667, 0, -12.667, -31.667, 0, 12.667, 180, 0, -145, 7.333, 0, -34.333, -7.333, 0, 34.333, 150, 0, -100, 3.333, 0, -33.333, -3.333, 0, 33.333, 158, 0, -42
-),
+"points": PackedVector3Array(26.667, 0, 0, -26.667, 0, 0, 140, 0, 0, 66.667, 0, 0, -66.667, 0, 0, 60, 0, 0, 70, 0, 0, -70, 0, 0, -60, 0, 0, 51.667, 0, -6, -51.667, 0, 6, -150, 0, 0, 30, 0, -25, -30, 0, 25, -215, 0, 18, -3.333, 0, -36.667, 3.333, 0, 36.667, -240, 0, 75, -33.333, 0, -15.667, 33.333, 0, 15.667, -205, 0, 128, -40, 0, -6.667, 40, 0, 6.667, -140, 0, 122, -38.333, 0, 1.333, 38.333, 0, -1.333, -85, 0, 148, -40, 0, 1, 40, 0, -1, -25, 0, 118, -41.667, 0, -0.667, 41.667, 0, 0.667, 35, 0, 145, -48.333, 0, 9, 48.333, 0, -9, 100, 0, 120, -51.667, 0, 11.667, 51.667, 0, -11.667, 180, 0, 118, -35, 0, 36, 35, 0, -36, 255, 0, 85, -8.333, 0, 55, 8.333, 0, -55, 285, 0, 10, 13.333, 0, 49.333, -13.333, 0, -49.333, 280, 0, -80, 33.333, 0, 21.667, -33.333, 0, -21.667, 245, 0, -138, 31.667, 0, -12.667, -31.667, 0, 12.667, 180, 0, -145, 7.333, 0, -34.333, -7.333, 0, 34.333, 150, 0, -100, 3.333, 0, -33.333, -3.333, 0, 33.333, 158, 0, -42),
 "tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
 point_count = 20
@@ -50,104 +52,138 @@ point_count = 20
 [sub_resource type="ShaderMaterial" id="Mat_asfalto"]
 render_priority = 0
 shader = ExtResource("3_asfalto")
+shader_parameter/color_asfalto = Color(0.23, 0.23, 0.25, 1)
+shader_parameter/color_linea = Color(0.95, 0.95, 0.9, 1)
+shader_parameter/color_piano_a = Color(0.85, 0.1, 0.1, 1)
+shader_parameter/color_piano_b = Color(0.95, 0.95, 0.95, 1)
+shader_parameter/ancho_piano = 0.06
+shader_parameter/largo_piano = 2.0
+shader_parameter/ancho_linea_central = 0.012
+shader_parameter/largo_segmento = 3.0
 
 [sub_resource type="ShaderMaterial" id="Mat_barrera"]
 render_priority = 0
 shader = ExtResource("4_barrera")
+shader_parameter/color_a = Color(0.85, 0.1, 0.1, 1)
+shader_parameter/color_b = Color(0.95, 0.95, 0.95, 1)
+shader_parameter/largo_franja = 3.0
 
-[node name="PistaAlameda" type="Node3D"]
+[node name="PistaAlameda" type="Node3D" unique_id=312976187]
+script = ExtResource("1_3g74d")
 
-[node name="Suelo" type="StaticBody3D" parent="."]
+[node name="Suelo" type="StaticBody3D" parent="." unique_id=1737527839]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Suelo"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Suelo" unique_id=1291244558]
 shape = SubResource("Suelo_shape")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Suelo"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Suelo" unique_id=882644705]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 300, 0, 0)
 mesh = SubResource("Suelo_mesh")
 
-[node name="Recorrido" type="Path3D" parent="." groups=["recorrido"]]
+[node name="Recorrido" type="Path3D" parent="." unique_id=442785926 groups=["recorrido"]]
 curve = SubResource("Curva_recorrido")
 
-[node name="Pista" type="Node3D" parent="." node_paths=PackedStringArray("recorrido")]
+[node name="Pista" type="Node3D" parent="." unique_id=1791195589 node_paths=PackedStringArray("recorrido")]
 script = ExtResource("1_gen")
 recorrido = NodePath("../Recorrido")
 material_carretera = SubResource("Mat_asfalto")
 material_barrera = SubResource("Mat_barrera")
 
-[node name="Hitos" type="Node3D" parent="."]
+[node name="Hitos" type="Node3D" parent="." unique_id=1786670621]
 
-[node name="LaMoneda" parent="Hitos" instance=ExtResource("5_moneda")]
+[node name="LaMoneda" parent="Hitos" unique_id=738391364 instance=ExtResource("5_moneda")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 0, -50)
 
-[node name="TorreEntel" parent="Hitos" instance=ExtResource("6_entel")]
+[node name="TorreEntel" parent="Hitos" unique_id=813089962 instance=ExtResource("6_entel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105, 0, -45)
 
-[node name="CerroSantaLucia" parent="Hitos" instance=ExtResource("7_cerro")]
+[node name="CerroSantaLucia" parent="Hitos" unique_id=806731713 instance=ExtResource("7_cerro")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 220, 0, -70)
 
-[node name="BibliotecaNacional" parent="Hitos" instance=ExtResource("8_biblio")]
+[node name="BibliotecaNacional" parent="Hitos" unique_id=1351747480 instance=ExtResource("8_biblio")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 100, 0, -42)
 
-[node name="IglesiaSanFrancisco" parent="Hitos" instance=ExtResource("9_sanfran")]
+[node name="IglesiaSanFrancisco" parent="Hitos" unique_id=386786164 instance=ExtResource("9_sanfran")]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 85, 0, 45)
 
-[node name="CasaCentralUChile" parent="Hitos" instance=ExtResource("10_uchile")]
+[node name="CasaCentralUChile" parent="Hitos" unique_id=653684954 instance=ExtResource("10_uchile")]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 0, 45)
 
-[node name="BarrioRepublica" parent="Hitos" instance=ExtResource("11_republica")]
+[node name="BarrioRepublica" parent="Hitos" unique_id=2091045763 instance=ExtResource("11_republica")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -185, 0, 68)
 
-[node name="TorreSantander" parent="Hitos" instance=ExtResource("20_torre_santander")]
+[node name="TorreSantander" parent="Hitos" unique_id=633461599 instance=ExtResource("20_torre_santander")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, -70, 0, 62)
 metadata/radio = 33.6
 
-[node name="EdificioResidencial" parent="Hitos" instance=ExtResource("21_edificio_residencial")]
+[node name="EdificioResidencial" parent="Hitos" unique_id=1112647948 instance=ExtResource("21_edificio_residencial")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, 178, 0, 52)
 metadata/radio = 15.8
 
-[node name="TorreS14A" parent="Hitos" instance=ExtResource("22_torre_s14_a")]
+[node name="TorreS14A" parent="Hitos" unique_id=455889477 instance=ExtResource("22_torre_s14_a")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, 215, 0, 38)
 metadata/radio = 17.4
 
-[node name="TorreS14D" parent="Hitos" instance=ExtResource("23_torre_s14_d")]
+[node name="TorreS14D" parent="Hitos" unique_id=1249212046 instance=ExtResource("23_torre_s14_d")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, 240, 0, 20)
 metadata/radio = 15.5
 
-[node name="HotelMarriott" parent="Hitos" instance=ExtResource("24_hotel_marriott")]
+[node name="HotelMarriott" parent="Hitos" unique_id=522077781 instance=ExtResource("24_hotel_marriott")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, -30, 0, -140)
 metadata/radio = 32.4
 
-[node name="TorreS14B" parent="Hitos" instance=ExtResource("25_torre_s14_b")]
+[node name="TorreS14B" parent="Hitos" unique_id=1704509278 instance=ExtResource("25_torre_s14_b")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, 40, 0, -105)
 metadata/radio = 15.9
 
-[node name="TorreS14C" parent="Hitos" instance=ExtResource("26_torre_s14_c")]
+[node name="TorreS14C" parent="Hitos" unique_id=104668890 instance=ExtResource("26_torre_s14_c")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, -95, 0, -125)
 metadata/radio = 33.2
 
-[node name="TorreS14E" parent="Hitos" instance=ExtResource("27_torre_s14_e")]
+[node name="TorreS14E" parent="Hitos" unique_id=778555031 instance=ExtResource("27_torre_s14_e")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, 100, 0, -115)
 metadata/radio = 21.3
 
-[node name="TorresAlameda" parent="Hitos" instance=ExtResource("28_torres_alameda")]
+[node name="TorresAlameda" parent="Hitos" unique_id=299209623 instance=ExtResource("28_torres_alameda")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, -305, 0, 50)
 metadata/radio = 97
 
-[node name="EdificioAguas" parent="Hitos" instance=ExtResource("29_edificio_aguas")]
+[node name="EdificioAguas" parent="Hitos" unique_id=1400235428 instance=ExtResource("29_edificio_aguas")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, -165, 0, -80)
 metadata/radio = 38.9
 
-[node name="EdificioDiegoPortales" parent="Hitos" instance=ExtResource("30_edificio_diego_portales")]
+[node name="EdificioDiegoPortales" parent="Hitos" unique_id=1780624019 instance=ExtResource("30_edificio_diego_portales")]
 transform = Transform3D(0.4959, 0, -0.0635, 0, 0.5, 0, 0.0635, 0, 0.4959, 380, 0, -15)
 metadata/radio = 100.6
 
-[node name="Cordillera" parent="." instance=ExtResource("12_cordillera")]
+[node name="Cordillera" parent="." unique_id=1347327154 instance=ExtResource("12_cordillera")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1100, 0, 0)
 
-[node name="Ciudad" type="Node3D" parent="." node_paths=PackedStringArray("pista", "hitos")]
+[node name="Ciudad" type="Node3D" parent="." unique_id=1058892453 node_paths=PackedStringArray("pista", "hitos")]
 script = ExtResource("2_ciudad")
 pista = NodePath("../Pista")
 hitos = NodePath("../Hitos")
+colores = PackedColorArray(0.86, 0.82, 0.72, 1, 0.75, 0.73, 0.7, 1, 0.8, 0.62, 0.5, 1, 0.92, 0.88, 0.8, 1, 0.6, 0.62, 0.66, 1, 0.85, 0.75, 0.55, 1)
 fachadas = Array[Texture2D]([ExtResource("40_fachada_rosada"), ExtResource("41_fachada_ministerio"), ExtResource("42_fachada_torre_blanca"), ExtResource("43_fachada_balcones")])
 pisos_por_fachada = PackedInt32Array(3, 9, 10, 10)
+
+[node name="Rampas" type="Node3D" parent="." unique_id=282699354]
+script = ExtResource("29_rmwse")
+
+[node name="Sketchfab_Scene2" parent="Rampas" unique_id=1491997934 instance=ExtResource("30_rmwse")]
+transform = Transform3D(-0.13799815, 0, -0.9904325, 0, 1, 0, 0.9904325, 0, -0.13799815, -14.085801, -0.395, 116.209305)
+
+[node name="Sketchfab_Scene3" parent="Rampas" unique_id=1086715439 instance=ExtResource("30_rmwse")]
+transform = Transform3D(0.11705297, 0, -0.9931257, 0, 1, 0, 0.9931257, 0, 0.11705297, 106.85414, -0.395, 121.954666)
+
+[node name="Sketchfab_Scene4" parent="Rampas" unique_id=1642553397 instance=ExtResource("30_rmwse")]
+transform = Transform3D(0.0014467761, 0, 0.9999989, 0, 1, 0, -0.9999989, 0, 0.0014467761, 123.26507, -0.395, 2.5196686)
+
+[node name="Sketchfab_Scene5" parent="Rampas" unique_id=2074223569 instance=ExtResource("30_rmwse")]
+transform = Transform3D(0.69157124, 0, -0.7223084, 0, 1, 0, 0.7223084, 0, 0.69157124, 242.69536, -0.395, 100.5883)
+
+[node name="Sketchfab_Scene6" parent="Rampas" unique_id=2146246207 instance=ExtResource("30_rmwse")]
+transform = Transform3D(0.9932878, 0, -0.11566915, 0, 1, 0, 0.11566915, 0, 0.9932878, 287.022, -0.395, -22.999851)
+
+[node name="Sketchfab_Scene7" parent="Rampas" unique_id=1245616502 instance=ExtResource("30_rmwse")]
+transform = Transform3D(0.514513, 0, 0.8574827, 0, 1, 0, -0.8574827, 0, 0.514513, 261.91745, -0.395, -129.70929)
