@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cckq81jm05uuh" path="res://scripts/hud.gd" id="1_eky44"]
 [ext_resource type="Texture2D" uid="uid://c28fes7fahwmq" path="res://assets/items/milk-cat-cat.png" id="2_dwyio"]
+[ext_resource type="FontFile" uid="uid://b7tn5u64io" path="res://resources/font/Daydream DEMO.otf" id="3_tkxp2"]
 
 [node name="HUD" type="CanvasLayer" unique_id=191410234]
 script = ExtResource("1_eky44")
@@ -83,3 +84,4 @@ layout_mode = 2
 [node name="Label" type="Label" parent="MarginContainer2/PanelContainer/Countdown" unique_id=1819410080]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_tkxp2")

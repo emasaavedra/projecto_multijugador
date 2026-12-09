@@ -5,6 +5,8 @@ const PLAYER_LAPS: PackedScene = preload("uid://blfte43wsa14n")
 const TAMANO_CASILLA: float = 96.0
 @onready var player_laps_container: VBoxContainer = %PlayerLapsContainer
 @onready var mancha_screen: TextureRect = $ManchaScreen 
+@onready var countdown: VBoxContainer = %Countdown
+@onready var label_countdown: Label = %Label
 
 var _icono_item: TextureRect
 var _usos_item: Label
@@ -38,10 +40,8 @@ func _crear_casilla_item() -> void:
 
 func mostrar_item(tipo: Items.Tipo, usos: int) -> void:
 	_icono_item.texture = Items.ICONOS.get(tipo)
+	
 	_usos_item.text = "x%d" % usos if usos > 1 else ""
-	
-	
-	
 
 func mostrar_mancha(duracion: float = 4.0) -> void:
 	if not mancha_screen:

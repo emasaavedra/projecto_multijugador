@@ -11,7 +11,7 @@ const LANA: PackedScene = preload("res://scenes/lana.tscn")
 @onready var timer: Timer = $Timer
 
 @export var countdown: float = 5.0
-@export var laps: int = 1
+@export var laps: int = 3
 ## Cada cuántos segundos el servidor recalcula las posiciones de la carrera
 @export var intervalo_posiciones: float = 0.5
 
@@ -42,6 +42,7 @@ func _ready() -> void:
 		player_data.player = player_inst
 		player_inst.toggleInputSync(false)
 		player_inst.hud.label_countdown.hide()
+		
 
 		player_inst.last_checkpoint = checkpoints.get_child(
 			checkpoints.get_child_count() - 1
@@ -51,12 +52,16 @@ func _ready() -> void:
 	if multiplayer.is_server():
 		Game.vote_updated.connect(_update_vote)
 		timer.timeout.connect(func() -> void: toggleInputBroadcast.rpc(true))
+		
 	Game.set_current_player_vote(true)
 	
 func _process(_delta: float) -> void:
 	if timer.is_stopped():
+		for player: Auto in players.get_children():
+			player.hud.label_countdown.hide()
 		return
 	for player: Auto in players.get_children():
+		player.hud.label_countdown.show()
 		var tiempo_formateado: String = "%.2f s" % timer.time_left
 		player.hud.label_countdown.text = str(tiempo_formateado)
 
@@ -164,8 +169,11 @@ func request_mancha() -> void:
 func toggleInputBroadcast(value: bool) -> void:
 	for player: Auto in players.get_children():
 		player.toggleInputSync(value)
-		player.hud.label_countdown.hide()
 		
+		player.hud.label_countdown.visible = false
+		
+
+@rpc("any_peer", "call_local", "reliable")
 func _update_vote(_id: int) -> void:
 	var consenso: bool = true
 	for player: Statics.PlayerData in Game.players:
@@ -176,8 +184,9 @@ func _update_vote(_id: int) -> void:
 		start_timer_rpc.rpc()
 		Game.reset_votes()
 
-@rpc("call_local", "reliable")
+@rpc("authority","call_local", "reliable")
 func start_timer_rpc() -> void:
-	timer.start()
+	timer.start(countdown)
+	
 	for player: Auto in players.get_children():
 		player.hud.label_countdown.show()

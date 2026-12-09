@@ -21,5 +21,5 @@ horizontal_alignment = 2
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Checkpoints"
+text = "Laps"
 horizontal_alignment = 2

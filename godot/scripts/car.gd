@@ -4,7 +4,7 @@ class_name Auto
 ## Jugador: un gato que corre por la pista con movimiento arcade estilo kart.
 ## Cada cliente mueve su propio gato y manda su posición a los demás.
 
-signal item_cambiado(tipo: Items.Tipo, usos: int)
+signal item_cambiado(tipo: int, usos: int)
 
 const GATO_MICRO: PackedScene = preload("res://scenes/gato_micro.tscn")
 @onready var gato_modelo: Node3D = $Gato
@@ -38,13 +38,15 @@ var last_checkpoint: Checkpoint
 
 # Velocidad hacia adelante (negativa = reversa)
 var speed: float = 0.0
-var item: Items.Tipo = Items.Tipo.NINGUNO
+var item: int = Items.Tipo.NINGUNO
 var usos_item: int = 0
 # Lo envía el servidor (0 = primer lugar)
 var posicion_carrera: int = 0
 var total_jugadores: int = 1
 
 var _churu_tiempo: float = 0.0
+var _boost_tiempo: float = 0.0
+var _boost_multiplicador: float = 1.0
 var _micro_tiempo: float = 0.0
 var _micro_offset: float = 0.0
 var _susto_tiempo: float = 0.0
@@ -70,7 +72,6 @@ func _ready() -> void:
 	add_to_group("jugadores")
 	var player_data: Statics.PlayerData = Game.instance.get_player(get_multiplayer_authority())
 	label_3d.text = player_data.name
-	hud.visible = is_multiplayer_authority()
 	victory_screen.hide()
 	# Que la cámara no choque con el propio gato
 	spring_arm_3d.add_excluded_object(get_rid())
@@ -91,6 +92,7 @@ func setup(player_data: Statics.PlayerData) -> void:
 	label_3d.text = player_data.name
 	set_multiplayer_authority(player_data.id)
 	camera_3d.current = is_multiplayer_authority()
+	hud.visible = is_multiplayer_authority()
 
 func _process(delta: float) -> void:
 	_actualizar_efectos_visuales(delta)
@@ -101,6 +103,7 @@ func _physics_process(delta: float) -> void:
 		return
 
 	_churu_tiempo = maxf(_churu_tiempo - delta, 0.0)
+	_boost_tiempo = maxf(_boost_tiempo - delta, 0.0)
 	_susto_tiempo = maxf(_susto_tiempo - delta, 0.0)
 	_invulnerable_tiempo = maxf(_invulnerable_tiempo - delta, 0.0)
 
@@ -122,9 +125,18 @@ func _mover_como_gato(delta: float) -> void:
 		speed = move_toward(speed, 0.0, brake_deceleration * 2.0 * delta)
 
 	var velocidad_maxima: float = max_speed * (1.0 + ayuda_rezagados * _avance_en_carrera())
-	if _churu_tiempo > 0.0 and force_input >= 0.0:
-		# El churu empuja aunque no se esté acelerando
-		speed = maxf(speed, velocidad_maxima * churu_multiplicador)
+
+	# Los boosts se combinan multiplicándose
+	var multiplicador_extra: float = 1.0
+	if _churu_tiempo > 0.0:
+		multiplicador_extra *= churu_multiplicador
+	if _boost_tiempo > 0.0:
+		multiplicador_extra *= _boost_multiplicador
+	multiplicador_extra = minf(multiplicador_extra, 2.0)  # tope opcional, ajústalo o quítalo
+
+	if multiplicador_extra > 1.0 and force_input >= 0.0:
+		# El boost empuja aunque no se esté acelerando
+		speed = maxf(speed, velocidad_maxima * multiplicador_extra)
 	elif force_input > 0.0:
 		speed = move_toward(speed, velocidad_maxima * force_input, acceleration * delta)
 	elif force_input < 0.0:
@@ -381,3 +393,11 @@ func toggleInputSync(value: bool) -> void:
 
 func init_countdown(count: float) -> void:
 	hud.init_countdown(count)
+
+func aplicar_boost(multiplicador_velocidad: float, duracion: float) -> void:
+	if not is_multiplayer_authority():
+		return
+	if _micro_tiempo > 0.0:
+		return
+	_boost_multiplicador = multiplicador_velocidad
+	_boost_tiempo = maxf(_boost_tiempo, duracion)
