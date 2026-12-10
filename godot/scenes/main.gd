@@ -12,7 +12,7 @@ const LANA: PackedScene = preload("res://scenes/lana.tscn")
 
 ## Segundos de la cuenta regresiva antes de partir (3, 2, 1, ¡YA!)
 @export var countdown: float = 3.0
-@export var laps: int = 1
+@export var laps: int = 3
 ## Cada cuántos segundos el servidor recalcula las posiciones de la carrera
 @export var intervalo_posiciones: float = 0.5
 
@@ -233,7 +233,8 @@ func request_mancha() -> void:
 func toggleInputBroadcast(value: bool) -> void:
 	for player: Auto in players.get_children():
 		player.toggleInputSync(value)
-		
+
+@rpc("any_peer", "call_local", "reliable")
 func _update_vote(_id: int) -> void:
 	var consenso: bool = true
 	for player: Statics.PlayerData in Game.players:
@@ -244,7 +245,7 @@ func _update_vote(_id: int) -> void:
 		start_timer_rpc.rpc()
 		Game.reset_votes()
 
-@rpc("call_local", "reliable")
+@rpc("authority","call_local", "reliable")
 func start_timer_rpc() -> void:
 	_ultimo_numero = 0
-	timer.start()
+	timer.start(countdown)

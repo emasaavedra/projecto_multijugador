@@ -13,8 +13,9 @@ func setup(player_data: Statics.PlayerData) -> void:
 	player_data.checkpoints_changed.connect(_on_checkpoints_change)
 
 func _on_checkpoints_change(value: int) -> void:
-	if Game.checkpoints_amount <= 0:
+	var checkpoints_amount = Game.checkpoints_amount
+	if checkpoints_amount <= 0:
 		number_laps.text = "0"
 		return
 	@warning_ignore("integer_division")
-	number_laps.text = str(value / Game.checkpoints_amount)
+	number_laps.text = str(value / checkpoints_amount) + "/" + str(Game.laps_amount)

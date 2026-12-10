@@ -14,6 +14,7 @@ const FOTOS_CUENTA: Dictionary = {
 	"¡YA!": "res://resources/fotos inicio/images (4).jpg",
 }
 const TAMANO_FOTO_CUENTA: float = 260.0
+const FUENTE_CUENTA: FontFile = preload("res://resources/font/Daydream DEMO.otf")
 
 var _icono_item: TextureRect
 var _usos_item: Label
@@ -52,10 +53,8 @@ func _crear_casilla_item() -> void:
 
 func mostrar_item(tipo: Items.Tipo, usos: int) -> void:
 	_icono_item.texture = Items.ICONOS.get(tipo)
+	
 	_usos_item.text = "x%d" % usos if usos > 1 else ""
-	
-	
-	
 
 ## Cuenta regresiva grande al centro de la pantalla, con un gatito por número
 func _crear_cuenta_regresiva() -> void:
@@ -74,7 +73,8 @@ func _crear_cuenta_regresiva() -> void:
 	caja.add_child(_foto_cuenta)
 	_texto_cuenta = Label.new()
 	_texto_cuenta.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_texto_cuenta.add_theme_font_size_override("font_size", 120)
+	_texto_cuenta.add_theme_font_override("font", FUENTE_CUENTA)
+	_texto_cuenta.add_theme_font_size_override("font_size", 90)
 	_texto_cuenta.add_theme_color_override("font_color", Color(1.0, 0.85, 0.2))
 	_texto_cuenta.add_theme_color_override("font_outline_color", Color.BLACK)
 	_texto_cuenta.add_theme_constant_override("outline_size", 18)

@@ -33,3 +33,7 @@ mono_crash.*.json
 
 # Archivos comprimidos
 *.zip
+godot/capture.exr
+godot/capture.exr.import
+godot/scripts/hdri.gd
+godot/scripts/hdri.gd.uid
