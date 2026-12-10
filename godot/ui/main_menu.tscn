@@ -2,7 +2,7 @@
 
 [ext_resource type="Theme" uid="uid://bwgdrcgopd0s1" path="res://lobby/lobby_theme.tres" id="1_3qnx1"]
 [ext_resource type="Script" uid="uid://cnbk17iq1x68f" path="res://ui/main_menu.gd" id="2_p6ygj"]
-[ext_resource type="Texture2D" uid="uid://bjtky3ty23rvl" path="res://resources/d1WawNY.jpg" id="3_wk0pr"]
+[ext_resource type="Texture2D" uid="uid://bjtky3ty23rvl" path="res://resources/fotos inicio/d1WawNY.jpg" id="3_wk0pr"]
 
 [node name="MainMenu" type="Control" unique_id=90432305]
 layout_mode = 3

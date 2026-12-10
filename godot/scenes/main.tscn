@@ -87,3 +87,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.62357, 1.0768249, 0)
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.04237175, -1.8647554, 31.52172)
 
 [node name="Checkpoints" type="Node3D" parent="." unique_id=1352871862]
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true

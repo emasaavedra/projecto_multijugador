@@ -2,7 +2,7 @@
 
 [ext_resource type="Theme" path="res://lobby/lobby_theme.tres" id="1_tema"]
 [ext_resource type="Script" path="res://ui/main_menu_bonito.gd" id="2_script"]
-[ext_resource type="Texture2D" path="res://resources/d1WawNY.jpg" id="3_mascota"]
+[ext_resource type="Texture2D" path="res://resources/fotos inicio/d1WawNY.jpg" id="3_mascota"]
 [ext_resource type="FontVariation" path="res://ui/fuente_titulo.tres" id="4_fuente_titulo"]
 [ext_resource type="FontFile" path="res://resources/font/Minecraftia-Regular.ttf" id="5_minecraftia"]
 

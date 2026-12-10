@@ -10,7 +10,8 @@ var player: Statics.PlayerData
 
 
 func _ready() -> void:
-	role_label.visible = Game.instance.use_roles
+	# Muestra el gato que eligió cada jugador
+	role_label.visible = true
 	Game.instance.player_updated.connect(_handle_player_updated)
 	update()
 
@@ -25,7 +26,7 @@ func update() -> void:
 	if not player:
 		return
 	name_label.text = player.name
-	role_label.text = Statics.get_role_name(player.role)
+	role_label.text = Personajes.nombre(player.personaje)
 	ready_icon.modulate = Color.GREEN if player.vote else Color.WHITE
 
 

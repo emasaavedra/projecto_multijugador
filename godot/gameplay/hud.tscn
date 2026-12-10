@@ -57,29 +57,3 @@ transform = Transform3D(1, 0, 0, 0, -0.011593245, 0.9999328, 0, -0.9999328, -0.0
 cull_mask = 1047555
 projection = 1
 size = 500.0
-
-[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1895020436]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -16.0
-offset_top = -16.0
-offset_right = 16.0
-offset_bottom = 16.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="PanelContainer" type="PanelContainer" parent="MarginContainer2" unique_id=1363040313]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-
-[node name="Countdown" type="VBoxContainer" parent="MarginContainer2/PanelContainer" unique_id=7755865]
-unique_name_in_owner = true
-layout_mode = 2
-
-[node name="Label" type="Label" parent="MarginContainer2/PanelContainer/Countdown" unique_id=1819410080]
-unique_name_in_owner = true
-layout_mode = 2

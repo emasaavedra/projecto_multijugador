@@ -118,6 +118,23 @@ func set_current_player_role(role: Statics.Role) -> void:
 
 
 @rpc("any_peer", "reliable", "call_local")
+func set_player_personaje(id: int, personaje: int) -> void:
+	# Cada jugador solo puede cambiar su propio gato
+	var sender: int = multiplayer.get_remote_sender_id()
+	if sender != 0 and sender != id:
+		return
+	var player: Statics.PlayerData = get_player(id)
+	if not player:
+		return
+	player.personaje = clampi(personaje, 0, Personajes.cantidad() - 1)
+	player_updated.emit(id)
+
+
+func set_current_player_personaje(personaje: int) -> void:
+	set_player_personaje.rpc(multiplayer.get_unique_id(), personaje)
+
+
+@rpc("any_peer", "reliable", "call_local")
 func set_player_vote(id: int, vote: bool) -> void:
 	var player: Statics.PlayerData = get_player(id)
 	if not player:

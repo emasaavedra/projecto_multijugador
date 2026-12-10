@@ -36,6 +36,8 @@ class PlayerData:
 	# Position relative to other players
 	var index: int = -1
 	var role: Role
+	## Índice del gato elegido en el lobby (ver Personajes.LISTA)
+	var personaje: int = 0
 	var vote: bool = false
 	var player: Auto
 	var checkpoints: int:
@@ -60,6 +62,7 @@ class PlayerData:
 			"name": name,
 			"index": index,
 			"role": role,
+			"personaje": personaje,
 			"vote": vote,
 			"checkpoints": checkpoints,
 		}
@@ -67,6 +70,7 @@ class PlayerData:
 	static func from_dict(data: Dictionary) -> PlayerData:
 		var player: PlayerData = PlayerData.new(data.id, data.name, data.index, data.role)
 		player.vote = data.vote
+		player.personaje = data.get("personaje", 0)
 		player.checkpoints = data.checkpoints
 		return player
 	
@@ -76,5 +80,6 @@ class PlayerData:
 		name = player_data.name
 		index = player_data.index
 		role = player_data.role
+		personaje = player_data.personaje
 		vote = player_data.vote
 		checkpoints = player_data.checkpoints

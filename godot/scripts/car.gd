@@ -10,15 +10,15 @@ const GATO_MICRO: PackedScene = preload("res://scenes/gato_micro.tscn")
 @onready var gato_modelo: Node3D = $Gato
 @onready var rotation_modelo: float = gato_modelo.rotation.y
 
-@export var max_speed: float = 22.0
+@export var max_speed: float = 30.0
 @export var reverse_speed: float = 7.0
-@export var acceleration: float = 30.0
+@export var acceleration: float = 40.0
 @export var brake_deceleration: float = 40.0
 @export var friction: float = 14.0
 @export var turn_speed: float = 2.5
 @export var gravity: float = 25.0
 @export var jump_force: float = 8.0
-@export var mouse_sensitivity: float = 0.01
+@export var mouse_sensitivity: float = 0.004
 @export var camera_min_pitch: float = -20
 @export var camera_max_pitch: float = 30
 @export_group("Items")
@@ -89,6 +89,7 @@ func _input(event: InputEvent) -> void:
 
 func setup(player_data: Statics.PlayerData) -> void:
 	label_3d.text = player_data.name
+	gato.usar_personaje(player_data.personaje)
 	set_multiplayer_authority(player_data.id)
 	camera_3d.current = is_multiplayer_authority()
 
@@ -323,9 +324,8 @@ func send_data(pos: Vector3, rot: Vector3, new_speed: float) -> void:
 	global_rotation = rot
 	speed = new_speed
 
-func write_winner(winner: String) -> void:
-	victory_screen.winner_label.text = winner
-	victory_screen.show()
+func write_winner(winner: String, gane_yo: bool = false) -> void:
+	victory_screen.celebrar(winner, gane_yo)
 	
 func rayito_effect() -> void:
 	# aqui deberia activarse la animación del rayito
